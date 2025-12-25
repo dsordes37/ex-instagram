@@ -1,5 +1,253 @@
-*{
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    color: white;
+    font-family: "Roboto";
+}
+
+body {
+    background-color: #121212;
+    display: flex;
+}
+
+header {
+    background-color: black;
+    width: 20vw; /* Menu mais estreito */
+    height: 100vh; /* Altura total da página */
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 20px 10px; /* Espaçamento interno */
+}
+
+h1 {
+    font-family: "Dancing Script";
+    font-size: 24px;
+    color: white;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 20px 0; /* Espaçamento entre itens do menu */
+    display: flex;
+    align-items: center;
+}
+
+ul li a {
+    font-size: 18px; /* Ajuste de tamanho da fonte */
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Espaço entre ícone e texto */
+    color: white;
+    text-decoration: none;
+}
+
+#display {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px ;
+    padding-left: 40px;
+    padding-right:40px ; 
+    height: auto;
+    width: 80vw; 
+    background-color: black;
+    margin-left: 22vw;
+ 
+}
+
+.story {
+    display: inline-block;
+    height: 70px;
+    width: 70px;
+    margin: 0 10px;
+    text-align: center;
+}
+main{
+    width: 70vw;
+}
+.story p {
+    padding: 5px 0 0 0;
+    font-size: 12px;
+}
+
+.story img {
+    height: 60px;
+    width: 60px;
+    border: 3px solid rgb(255, 0, 170);
+    border-radius: 50%;
+}
+
+#feed {
+    margin-left: 28vw; 
+    padding: 20px;
+    width: 40vw; 
+    background-color: #121212;
+    align-items: center;
+
+}
+.post-img{
+    height: 800px;
+    width: 100%;
+    border-radius: 10px;
+    
+
+}
+
+.post {
+    background-color: black;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 10px;
+    align-items: center;
+    color: white;
+}
+.perfil{
+    display: flex;
+    height: 70px;
+    width: 70px;
+
+   
+}
+ .perfil img{
+    height: 30px;
+    width: 30px;
+    border: 3px solid rgb(255, 0, 170);
+    border-radius: 50%;
+}
+.perfil p{
+    padding-left: 5px;
+}
+.post hr{
+margin-top: -20px;
+margin-bottom: 10px;
+}
+
+
+
+.post-content {
+    margin-top: 10px;
+}
+
+.post-content h2 {
+    color: #ddd;
+}
+
+.post-content p {
+    color: #999;
+}
+
+.post-bottom {
+    padding: 10px;
+    border-top: 1px solid #444;
+}
+
+.post-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.post-actions i {
+    font-size: 24px;
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+.save-icon {
+    margin-left: auto;
+}
+
+.post-info {
+    font-size: 14px;
+    color: #bbb;
+}
+
+.post-info p {
+    margin: 5px 0;
+}
+
+.comment-section {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #888;
+}
+
+.comment-section p {
+    font-style: italic;
+    color: #bbb;
+}
+.suggestions-section {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #333;
+    border-radius: 10px;
+    color: white;
+    max-width: 300px;
+    position: fixed;
+    
+
+}
+
+.suggestions-section h3 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #bbb;
+    margin-bottom: 15px;
+}
+
+.suggestion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.suggestion-info {
+    display: flex;
+    align-items: center;
+}
+
+.profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.suggestion-text {
+    font-size: 14px;
+}
+
+.username {
+    font-weight: bold;
+    color: white;
+}
+
+.suggestion-action {
+    font-size: 12px;
+    color: #888;
+}
+
+.follow-btn {
+    background-color: #0095f6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.follow-btn:hover {
+    background-color: #007bb5;
 }
